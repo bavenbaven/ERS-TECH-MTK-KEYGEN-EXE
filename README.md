@@ -13,41 +13,35 @@
 
 ## 当前版本
 
-| 版本 | 大小 | 更新时间 |
-|---|---|---|
-| **v1.4.9** | 215,040 字节 | 2026-11-28 |
+最新版本号、大小、SHA256、更新说明，请见本仓库的 [`releases.json`](releases.json)（与官网实时一致）。
 
-### 更新说明
+也可以在浏览器打开版本接口查看：
 
-- 启动自动检测新版本，一键更新
-- SOC ID 支持更多日志格式
+```
+https://ers-tech.net/mtk/api/version
+```
+
+## 版本策略
+
+- 始终保留最近 **2 个**版本（当前版 + 上一版），本仓库与服务器同步
+- 下载指定版本：`https://ers-tech.net/mtk/download?v=<版本号>`
+- 更旧的版本会下线（返回 404）
+- 客户端启动时会自动检测新版本并提示一键更新
 
 ## 单机版说明
 
 - 免安装，双击即用（需 .NET Framework 4.x，Windows 自带）
 - 与网页版 **共用同一套账号密码**、同一份授权
 - 同一账号换电脑登录有冷却限制，请勿多人共用
-- 首次登录后会自动记住账号密码（本机加密，换电脑无效）
+- 首次登录后可勾选「记住账号和密码」（DPAPI 本机加密，换电脑无效）
 
-## 校验
-
-```
-文件：ERS TECH MTK KEYGEN v1.4.9.exe
-大小：215040
-SHA256：B650BE405236D13E22DFF1A9C036458343EB793334B5E1A8634A8AEC6B540D10
-```
-
-Windows 校验命令：
+## 校验文件
 
 ```powershell
-Get-FileHash "ERS TECH MTK KEYGEN v1.4.9.exe" -Algorithm SHA256
+Get-FileHash "ERS TECH MTK KEYGEN v<版本号>.exe" -Algorithm SHA256
 ```
 
-## 版本策略
-
-- 始终保留最近 **2 个**版本（当前版 + 上一版）
-- 旧版本下载：`https://ers-tech.net/mtk/download?v=<版本号>`
-- 更旧的版本会下线（返回 404）
+把结果与 [`releases.json`](releases.json) 里的 `sha256` 对比，一致即未被篡改。
 
 ## 版权
 
