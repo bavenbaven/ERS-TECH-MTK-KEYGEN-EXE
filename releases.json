@@ -1,18 +1,18 @@
 ﻿{
     "name":  "ERS TECH MTK KEYGEN",
     "latest":  {
-                   "version":  "1.5.0",
-                   "size":  281600,
-                   "sha256":  "737EB978DDC8F73B75FFD824977F0D67A589779AF1768076EFBB2B0A0A6540FA",
-                   "notes":  "更换高清 ERS TECH 官方图标与字标 LOGO（登录页 / 主界面 / 网页版统一）",
-                   "releasedAt":  1795915505843
+                   "version":  "1.5.1",
+                   "size":  285696,
+                   "sha256":  "FE0BDFED64F8C023980DDC32E8FB78709485FECD61EEBAA3FC6C77737AEC7095",
+                   "notes":  "修复证书校验绕过风险；新增取消按钮与单实例；异常写入 diag.log 并轮转；日志上限对齐 1MB；源码拆分 + 34 项回归测试",
+                   "releasedAt":  1796284510845
                },
     "prev":  {
-                 "version":  "1.4.9",
-                 "size":  215040,
-                 "sha256":  "B650BE405236D13E22DFF1A9C036458343EB793334B5E1A8634A8AEC6B540D10",
-                 "notes":  "启动自动检测新版本，一键更新；SOC ID 支持更多日志格式",
-                 "releasedAt":  1795840447948
+                 "version":  "1.5.0",
+                 "size":  281600,
+                 "sha256":  "737EB978DDC8F73B75FFD824977F0D67A589779AF1768076EFBB2B0A0A6540FA",
+                 "notes":  "更换高清 ERS TECH 官方图标与字标 LOGO（登录页 / 主界面 / 网页版统一）",
+                 "releasedAt":  1795915505843
              },
     "officialDownload":  "https://ers-tech.net/mtk/download",
     "webApp":  "https://ers-tech.net/mtk",
