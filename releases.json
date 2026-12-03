@@ -1,18 +1,18 @@
 ﻿{
     "name":  "ERS TECH MTK KEYGEN",
     "latest":  {
-                   "version":  "1.5.1",
-                   "size":  285696,
-                   "sha256":  "FE0BDFED64F8C023980DDC32E8FB78709485FECD61EEBAA3FC6C77737AEC7095",
-                   "notes":  "修复证书校验绕过风险；新增取消按钮与单实例；异常写入 diag.log 并轮转；日志上限对齐 1MB；源码拆分 + 34 项回归测试",
-                   "releasedAt":  1796284510845
+                   "version":  "1.5.2",
+                   "size":  284672,
+                   "sha256":  "097433B955D48E537CCD846EE73127BA617C64812A4FD79E5D990BD2F26956DF",
+                   "notes":  "IPv4 优先：IPv6 路由不通时不再卡到超时（实测 462ms 连通）；修复网络失败后不会回退的死代码；日志/取消/单实例等 1.5.1 全部改动",
+                   "releasedAt":  1796287583941
                },
     "prev":  {
-                 "version":  "1.5.0",
-                 "size":  281600,
-                 "sha256":  "737EB978DDC8F73B75FFD824977F0D67A589779AF1768076EFBB2B0A0A6540FA",
-                 "notes":  "更换高清 ERS TECH 官方图标与字标 LOGO（登录页 / 主界面 / 网页版统一）",
-                 "releasedAt":  1795915505843
+                 "version":  "1.5.1",
+                 "size":  285696,
+                 "sha256":  "FE0BDFED64F8C023980DDC32E8FB78709485FECD61EEBAA3FC6C77737AEC7095",
+                 "notes":  "修复证书校验绕过风险；新增取消按钮与单实例；异常写入 diag.log 并轮转；日志上限对齐 1MB；源码拆分 + 34 项回归测试",
+                 "releasedAt":  1796284510845
              },
     "officialDownload":  "https://ers-tech.net/mtk/download",
     "webApp":  "https://ers-tech.net/mtk",
