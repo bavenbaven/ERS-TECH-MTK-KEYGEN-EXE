@@ -1,18 +1,18 @@
 ﻿{
     "name":  "ERS TECH MTK KEYGEN",
     "latest":  {
-                   "version":  "1.5.2",
+                   "version":  "1.5.3",
                    "size":  284672,
-                   "sha256":  "097433B955D48E537CCD846EE73127BA617C64812A4FD79E5D990BD2F26956DF",
-                   "notes":  "IPv4 优先：IPv6 路由不通时不再卡到超时（实测 462ms 连通）；修复网络失败后不会回退的死代码；日志/取消/单实例等 1.5.1 全部改动",
-                   "releasedAt":  1796287583941
+                   "sha256":  "850B7550FB79B5A88223A008C07EBE8BD60A8C33FF571EA2A57C7BD322379B07",
+                   "notes":  "移除 dev.txt 接口覆盖后门（仅调试构建可用）；其余同 1.5.2",
+                   "releasedAt":  1796372251480
                },
     "prev":  {
-                 "version":  "1.5.1",
-                 "size":  285696,
-                 "sha256":  "FE0BDFED64F8C023980DDC32E8FB78709485FECD61EEBAA3FC6C77737AEC7095",
-                 "notes":  "修复证书校验绕过风险；新增取消按钮与单实例；异常写入 diag.log 并轮转；日志上限对齐 1MB；源码拆分 + 34 项回归测试",
-                 "releasedAt":  1796284510845
+                 "version":  "1.5.2",
+                 "size":  284672,
+                 "sha256":  "097433B955D48E537CCD846EE73127BA617C64812A4FD79E5D990BD2F26956DF",
+                 "notes":  "IPv4 优先：IPv6 路由不通时不再卡到超时（实测 462ms 连通）；修复网络失败后不会回退的死代码；日志/取消/单实例等 1.5.1 全部改动",
+                 "releasedAt":  1796287583941
              },
     "officialDownload":  "https://ers-tech.net/mtk/download",
     "webApp":  "https://ers-tech.net/mtk",
